@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Органические вещества клетки</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: linear-gradient(135deg, #ffecd2, #fcb69f); }
+    header { background: #ff6f61; padding: 15px; display: flex; justify-content: space-around; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+    header a { color: white; text-decoration: none; font-weight: bold; font-size: 18px; transition: 0.3s; }
+    header a:hover { transform: scale(1.1); }
+    section { display: none; padding: 20px; min-height: 100vh; background-size: cover; background-position: center; color: #fff; }
+    #theory { background-image: url('/mnt/data/theory_image.jpg..png'); }
+    #tasks { background-image: url('/mnt/data/tasks_image.jpg..png'); }
+    #test { background-image: url('/mnt/data/test_image.jpg'); }
+    #homework { background: linear-gradient(#fff3e6, #ffd6e0); color: #000; }
+    .active { display: block; }
+    .task, .test-container { background: rgba(255,255,255,0.9); color:#000; padding:20px; border-radius:15px; margin-bottom:15px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    button { padding: 10px 20px; margin-top: 10px; border: none; border-radius: 8px; background: #ff6f61; color: #fff; cursor: pointer; font-size: 16px; transition: 0.3s; }
+    button:hover { background: #ff856f; transform: scale(1.05); }
+    .hidden { display: none; }
+    textarea { width:100%; height:150px; padding:10px; border-radius:10px; border:1px solid #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" onclick="showSection('theory')">Теория</a>
+    <a href="#" onclick="showSection('tasks')">Задания</a>
+    <a href="#" onclick="showSection('test')">Тест</a>
+    <a href="#" onclick="showSection('homework')">Домашнее задание</a>
+  </header>
+
+  <section id="theory" class="active">
+    <h2>Органические вещества клетки: полимеры и мономеры</h2>
+    <div class="task">
+      <p>Живые клетки построены из органических веществ: углеводов, липидов, белков и нуклеиновых кислот.</p>
+      <p><b>1. Мономеры и полимеры</b><br>Мономер – маленькая молекула-«кирпичик».<br>Полимер – большая молекула, состоящая из множества мономеров.<br>Пример: бусы (полимер) из бусинок (мономеров).</p>
+      <p><b>2. Основные органические вещества клетки:</b></p>
+      <ul>
+        <li><b>Углеводы:</b> мономеры – моносахариды; полимеры – дисахариды, полисахариды. Функции – энергия, запас, строительная.</li>
+        <li><b>Липиды:</b> мономеры – глицерин и жирные кислоты; полимер – триглицерид. Функции – энергия, изоляция, мембраны.</li>
+        <li><b>Белки:</b> мономеры – аминокислоты; полимеры – белки. Функции – ферментативная, строительная, защитная, транспортная.</li>
+        <li><b>Нуклеиновые кислоты:</b> мономеры – нуклеотиды; полимеры – ДНК и РНК. Функции – хранение и передача наследственной информации.</li>
+      </ul>
+      <p><b>Итог:</b> все органические вещества клетки – это полимеры из мономеров.</p>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <h2>Задания</h2>
+    <div class="task">
+      <p><b>Задание 1.</b> Заполни таблицу.</p>
+      <pre>
+Класс веществ      Мономер              Полимер                Функции
+Углеводы           ...                  Крахмал, ...           Запас энергии, строительная
+Белки              ...                  Белок                  ...
+Нуклеиновые к-ты   Нуклеотид            ...                    Хранение информации
+Липиды             Глицерин+...         Жиры                   ...
+      </pre>
+    </div>
+    <div class="task">
+      <p><b>Задание 2.</b> Верно или неверно?</p>
+      <ol>
+        <li>Мономеры – крупные молекулы, а полимеры – маленькие.</li>
+        <li>Белки состоят из аминокислот.</li>
+        <li>ДНК – это полимер из нуклеотидов.</li>
+        <li>Жиры выполняют только защитную функцию.</li>
+        <li>Целлюлоза и хитин – полимеры.</li>
+      </ol>
+    </div>
+    <div class="task">
+      <p><b>Задание 3.</b> Соотнеси мономеры и полимеры:</p>
+      <ol>
+        <li>Аминокислота – ?</li>
+        <li>Нуклеотид – ?</li>
+        <li>Глюкоза – ?</li>
+        <li>Глицерин+жирные кислоты – ?</li>
+      </ol>
+      <p>А) Белок  Б) ДНК  В) Жир  Г) Крахмал</p>
+    </div>
+  </section>
+
+  <section id="test">
+    <div class="test-container">
+      <h2>Тест</h2>
+      <p><b>Правило:</b> Тест можно пройти только один раз. Время ограничено 3 минутами. После завершения изменить ответы нельзя.</p>
+      <label>Имя: <input type="text" id="studentName"></label><br><br>
+      <label>Выбери вариант:
+        <select id="variant">
+          <option value="">--</option>
+          <option value="1">Вариант 1</option>
+          <option value="2">Вариант 2</option>
+        </select>
+      </label>
+      <br><br>
+      <button onclick="startTest()">Начать тест</button>
+      <div id="timer"></div>
+      <form id="testForm" class="hidden"></form>
+      <button id="finishBtn" class="hidden" onclick="finishTest()">Завершить тест</button>
+      <div id="result" class="hidden"></div>
+    </div>
+  </section>
+
+  <section id="homework">
+    <h2>Домашнее задание</h2>
+    <p>Изобрази в виде рисунка или маленького комикса, как мономеры соединяются в полимер (например: бусинки нанизываются на нитку).</p>
+    <textarea></textarea>
+  </section>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      if(testStarted && id!=='test') {
+        document.querySelectorAll('#testForm input').forEach(inp=>inp.disabled=true);
+      }
+    }
+
+    let testStarted = false;
+    let timerInterval;
+    let score = 0;
+
+    function startTest() {
+      if(localStorage.getItem('testDone')) { alert('Вы уже проходили тест.'); return; }
+      let name = document.getElementById('studentName').value;
+      let variant = document.getElementById('variant').value;
+      if(!name || !variant) { alert('Введите имя и выберите вариант!'); return; }
+      document.getElementById('testForm').classList.remove('hidden');
+      document.getElementById('finishBtn').classList.remove('hidden');
+      loadQuestions(variant);
+      startTimer(3*60);
+      testStarted = true;
+    }
+
+    function loadQuestions(variant) {
+      let form = document.getElementById('testForm');
+      form.innerHTML = '';
+      let questions = (variant==1)? variant1 : variant2;
+      questions.forEach((q,i)=>{
+        let div = document.createElement('div');
+        div.innerHTML = `<p>${i+1}. ${q.q}</p>` + q.a.map((ans,j)=>`<label><input type='radio' name='q${i}' value='${j}'> ${ans}</label><br>`).join('');
+        form.appendChild(div);
+      });
+    }
+
+    function startTimer(seconds) {
+      let timerDiv = document.getElementById('timer');
+      let remaining = seconds;
+      timerDiv.textContent = 'Осталось времени: ' + remaining + ' сек';
+      timerInterval = setInterval(()=>{
+        remaining--;
+        timerDiv.textContent = 'Осталось времени: ' + remaining + ' сек';
+        if(remaining <= 0) {
+          clearInterval(timerInterval);
+          finishTest();
+        }
+      },1000);
+    }
+
+    function finishTest() {
+      clearInterval(timerInterval);
+      let variant = document.getElementById('variant').value;
+      let questions = (variant==1)? variant1 : variant2;
+      score = 0;
+      questions.forEach((q,i)=>{
+        let answer = document.querySelector(`input[name=q${i}]:checked`);
+        if(answer && parseInt(answer.value)===q.correct) score++;
+      });
+      document.getElementById('result').textContent = 'Вы набрали ' + score + ' из ' + questions.length + ' баллов.';
+      document.getElementById('result').classList.remove('hidden');
+      document.querySelectorAll('#testForm input').forEach(inp=>inp.disabled=true);
+      localStorage.setItem('testDone', true);
+    }
+
+    const variant1 = [
+      {q:'Из чего состоит любое живое существо?', a:['Из органов','Из клеток','Из тканей','Из костей'], correct:1},
+      {q:'У растений есть то, чего нет у животных.', a:['Клеточная мембрана','Ядро','Клеточная стенка','Рибосомы'], correct:2},
+      {q:'Где у растений происходит фотосинтез?', a:['В хлоропластах','В митохондриях','В рибосомах','В ядре'], correct:0},
+      {q:'Где хранится ДНК?', a:['В цитоплазме','В ядре','В мембране','В вакуоли'], correct:1},
+      {q:'Какая ткань проводит воду и минеральные вещества?', a:['проводящая','механическая','покровная','основная'], correct:0},
+      {q:'Какой органоид называют «станцией энергии» клетки?', a:['Хлоропласт','Рибосома','Митохондрия','Вакуоль'], correct:2},
+      {q:'Какая ткань образует все остальные ткани растения?', a:['Защитная','Образовательная','Проводящая','Запасающая'], correct:1},
+      {q:'Какая ткань защищает растение от высыхания?', a:['Проводящая','Запасающая','Покровная','Образовательная'], correct:2},
+      {q:'Для чего растению нужна вакуоль?', a:['Чтобы делиться','Хранить воду и вещества','Выделять энергию','Создавать белки'], correct:1},
+      {q:'Какая ткань имеет толстые стенки и делает растение прочным?', a:['Основная','Запасающая','Механическая','Проводящая'], correct:2}
+    ];
+
+    const variant2 = [
+      {q:'Для чего нужна клеточная мембрана?', a:['Запасать вещества','Делиться','Защищать и пропускать нужные вещества','Фотосинтез'], correct:2},
+      {q:'Какой органоид синтезирует белки?', a:['Ядро','Рибосома','Вакуоль','Хлоропласт'], correct:1},
+      {q:'Какой органоид управляет всеми процессами в клетке?', a:['Ядро','Вакуоль','Хлоропласт','Рибосома'], correct:0},
+      {q:'Где клетка получает энергию при дыхании?', a:['В ядре','В рибосомах','В митохондриях','В вакуоли'], correct:2},
+      {q:'Какая ткань проводит питательные вещества?', a:['Проводящая','Основная','Механическая','Запасающая'], correct:0},
+      {q:'В какой ткани идёт фотосинтез?', a:['Проводящей','Механической','Основной','Образовательной'], correct:2},
+      {q:'Какой органоид хранит воду и вещества?', a:['Вакуоль','Ядро','Рибосома','Митохондрия'], correct:0},
+      {q:'Какой органоид выполняет транспорт?', a:['Митохондрия','Аппарат Гольджи','Хлоропласт','Рибосома'], correct:1},
+      {q:'Для чего растению нужна механическая ткань?', a:['Запасать вещества','Быть крепким и держать форму','Защищать от насекомых','Проводить воду'], correct:1},
+      {q:'Чем отличаются клетки образовательной ткани?', a:['Они маленькие и делятся','У них толстые стенки','Они мёртвые','У них огромные вакуоли'], correct:0}
+    ];
+  </script>
+</body>
+</html>
